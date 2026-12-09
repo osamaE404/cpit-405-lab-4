@@ -1,0 +1,1 @@
+document.querySelector('#order').addEventListener('submit',event=>{event.preventDefault();document.querySelector('#result').textContent='Order form complete. This is a local demonstration; no order has been sent.';});document.querySelector('#order').addEventListener('reset',()=>{document.querySelector('#result').textContent='';});
